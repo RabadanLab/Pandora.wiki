@@ -1,4 +1,4 @@
-### Minor Changes:
+# Minor Changes:
 - SGE flag
 - contig length defaults
 - tophat replaces STAR for remapping
