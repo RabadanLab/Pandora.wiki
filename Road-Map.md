@@ -1,5 +1,5 @@
 ### Pending Upgrades:
-- SGE support should be default, --noSGE should disable __all qsub commands__ in the pipeline
+ - SGE support should be default, --noSGE should disable __all qsub commands__ in the pipeline
 - set taxid blacklist to the file in resources/
 - ART simulation of a mixed microbe sample that lives in resources/ and will serve as a test file
 - flesh out pandora.py {remap, aggregate}
