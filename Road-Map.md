@@ -1,12 +1,9 @@
 ### Pending Upgrades:
 - SGE support should be default, --noSGE should disable __all qsub commands__ in the pipeline
-- a taxid blacklist default file as part of resources/
-- ART simulations for microbial fastq files as part of a testing framework (microbial genomes will live in resources/)
-- flesh out pandora.py {simulate, remap, aggregate}
-
-### Dark Matter:
-- perhaps use blastx / blastp / orfinder mix to nominate interesting ORFs
-- motif recurrence across detected ORFs
+- set taxid blacklist to the file in resources/
+- ART simulation of a mixed microbe sample that lives in resources/ and will serve as a test file
+- flesh out pandora.py {remap, aggregate}
+- use blastx -> orfinder sequence to replace prodigal
 
 ### Microbial Annotation and Multi-Sample Aggregation:
 - store a copy of patric database in resources/ for bacterial traits
