@@ -12,9 +12,9 @@
 - store a copy of patric database in resources/ for bacterial traits
 - define host endogenous retrovirus loci to be quantified at host_separation stage
 - "aggregate" will condense the information from individual runs into a single table with a fixed set of features:
-    1. total reads
-    2. non-human reads
-    3. HERV reads
-    4. viral load
-    5. bacterial load
-    6. recurrent unknown AA motifs (comma separated) 
+    - total reads
+    - non-human reads
+    - HERV reads
+    - viral load
+    - bacterial load
+    - recurrent unknown AA motifs (comma separated) 
