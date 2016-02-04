@@ -17,4 +17,6 @@
     - HERV reads
     - viral load
     - bacterial load
-    - recurrent unknown AA motifs (comma separated) 
+    - proportions of aerobic / facultative / anaerobic bacteria
+    - proportions of gram positive / negative bacteria
+    - recurrent unknown AA motifs (comma separated)
