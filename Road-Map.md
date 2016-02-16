@@ -19,3 +19,4 @@
 
 ### Scientific Hygiene
 - design a 2D calibration panel to promote intuition about sensitivity vs. load vs. genome size etc.
+- how to give a probabilistic assignment of taxa present??
