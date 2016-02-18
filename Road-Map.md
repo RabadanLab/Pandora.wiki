@@ -1,5 +1,8 @@
 ### Pending Upgrades:
 - add a -gz flag to indicate whether the input fastq files are gzipped
+- more graceful exiting in the following cases:
+ - no unmapped reads after star or after bowtie2
+ - no contigs pass length threshold after trinity
 - megablast the orphan unmapped reads which don't map to the assembly. sub-command = "pandora salvage"
 - consider making a slurm flag for users with no SGE
 - count gene features in the host map bam file for pathway quantification - e.g., innate immunity, hypoxia. this requires a custom GTF file be added to resources/ and a software dependency for the featureCounts program
