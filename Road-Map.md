@@ -1,10 +1,10 @@
 ### Pending Upgrades:
 - add a -gz flag to indicate whether the input fastq files are gzipped
-- count gene features in the host map bam file for pathway quantification - e.g., innate immunity, hypoxia. this requires a custom GTF file be added to resources/ and a software dependency for the featureCounts program
-- if possible, define HERV loci to be quantified at host_separation stage
-- home-rolled orf detection and in silico translation -> blastp; this is the new discovery step
 - megablast the orphan unmapped reads which don't map to the assembly. sub-command = "pandora salvage"
 - consider making a slurm flag for users with no SGE
+- count gene features in the host map bam file for pathway quantification - e.g., innate immunity, hypoxia. this requires a custom GTF file be added to resources/ and a software dependency for the featureCounts program
+- if possible, define HERV loci to be quantified at host_separation stage
+- home rolled orf detection and in silico translation -> blastp; this is the new discovery step
 
 ### Multi-Sample Aggregation:
 - "pandora aggregate" will condense the information from individual runs into a single table with a fixed set of features:
@@ -20,4 +20,4 @@
 
 ### Scientific Hygiene
 - design a 2D calibration panel to promote intuition about sensitivity vs. load vs. genome size etc.
-- how to give a probabilistic assignment of taxa present??
+- how to give a probabilistic assignment of taxa present?
