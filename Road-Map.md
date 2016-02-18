@@ -1,5 +1,4 @@
 ### Pending Upgrades:
-- add a -gz flag to indicate whether the input fastq files are gzipped
 - more graceful exiting in the following cases:
  - no unmapped reads after star or after bowtie2
  - no contigs pass length threshold after trinity
