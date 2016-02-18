@@ -1,4 +1,5 @@
 ### Pending Upgrades:
+- add a -gz flag to indicate whether the input fastq files are gzipped
 - count gene features in the host map bam file for pathway quantification - e.g., innate immunity, hypoxia. this requires a custom GTF file be added to resources/ and a software dependency for the featureCounts program
 - if possible, define HERV loci to be quantified at host_separation stage
 - home-rolled orf detection and in silico translation -> blastp; this is the new discovery step
