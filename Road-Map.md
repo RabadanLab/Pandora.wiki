@@ -1,9 +1,8 @@
-### Pending Upgrades:
+### Short-Term Upgrades:
 - more graceful exiting in the following cases:
  - no unmapped reads after star or after bowtie2
  - no contigs pass length threshold after trinity
 - megablast the orphan unmapped reads which don't map to the assembly. sub-command = "pandora salvage"
-- consider making a slurm flag for users with no SGE
 - count gene features in the host map bam file for pathway quantification - e.g., innate immunity, hypoxia. this requires a custom GTF file be added to resources/ and a software dependency for the featureCounts program
 - if possible, define HERV loci to be quantified at host_separation stage
 - home rolled orf detection and in silico translation -> blastp; this is the new discovery step
@@ -24,3 +23,5 @@
 ### Scientific Hygiene
 - design a 2D calibration panel to promote intuition about sensitivity vs. load vs. genome size etc.
 - how to give a probabilistic assignment of taxa present?
+
+### Long-Term Upgrades
