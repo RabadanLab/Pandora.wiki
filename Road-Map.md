@@ -25,3 +25,4 @@
 - how to give a probabilistic assignment of taxa present?
 
 ### Long-Term Upgrades
+- support for SLURM
