@@ -7,6 +7,7 @@
 - count gene features in the host map bam file for pathway quantification - e.g., innate immunity, hypoxia. this requires a custom GTF file be added to resources/ and a software dependency for the featureCounts program
 - if possible, define HERV loci to be quantified at host_separation stage
 - home rolled orf detection and in silico translation -> blastp; this is the new discovery step
+ - open question of how to analyze orfs_noblastp.fasta (k-mer composition)
 
 ### Multi-Sample Aggregation:
 - "pandora aggregate" will condense the information from individual runs into a single table with a fixed set of features:
