@@ -1,12 +1,11 @@
 ### Short-Term Upgrades:
+- Add support for multiple files for the same sequencing run, e.g. -r1 lane001_1.fasta,lane002_1.fastq -r2 lane001_2.fasta,lane002_2.fastq
 - more graceful exiting in the following cases:
  - no unmapped reads after star or after bowtie2
  - no contigs pass length threshold after trinity
-- megablast the orphan unmapped reads which don't map to the assembly. sub-command = "pandora salvage"
 - count gene features in the host map bam file for pathway quantification - e.g., innate immunity, hypoxia. this requires a custom GTF file be added to resources/ and a software dependency for the featureCounts program
-- home rolled orf detection and in silico translation -> blastp; this is the new discovery step
- - open question of how to analyze orfs_noblastp.fasta (k-mer composition)
-- Add support for multiple files for the same sequencing run.
+- home rolled orf detection -> blastp; this is the new discovery step and should be turned off by default
+ - open question of how to later analyze orfs_noblastp.fasta (perhaps k-mer composition)
 
 ### Multi-Sample Aggregation:
 - "pandora aggregate" will condense the information from individual runs into a single table with a fixed set of features:
