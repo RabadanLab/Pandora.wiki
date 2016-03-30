@@ -1,8 +1,6 @@
 ### Short-Term Upgrades:
-- Add support for multiple files for the same sequencing run, e.g. -r1 lane001_1.fasta,lane002_1.fastq -r2 lane001_2.fasta,lane002_2.fastq
 - graceful exiting in case star, bowtie2, or trinity crash (lack of memory for example)
 - count gene features in the host map bam file for pathway quantification - e.g., innate immunity, hypoxia. this requires a custom GTF file be added to resources/ and a software dependency for the featureCounts program
-- home rolled orf detection -> blastp; this is the new discovery step and should be turned off by default
  - open question of how to later analyze orfs_noblastp.fasta (perhaps k-mer composition)
 
 ### Multi-Sample Aggregation:
