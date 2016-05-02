@@ -6,6 +6,7 @@
 - improve logging and graceful exits: write error to stderr (not stdout), and echo step in the error message (so know where error occurred); determine how to deal with w constituent programs that echo a lot of verbiage to stdout or stderr (do we want this stuff in the main logs, sub-logs, etc.?)
 - make a testing framework with sample files, so code can be changed w/o fear of error
 - get the machine learning part working: design a panel of RNA (transcriptome) pathogen dilutions (and then calibrate sensitivity etc)
+- make SGE mem flags options or configurable via the config file
 
 ### Multi-Sample Aggregation:
 - "pandora aggregate" will condense the information from individual runs into a single table with a fixed set of features:
